@@ -1,0 +1,3 @@
+C:\Users\Preeti\source\repos\SuperMarketInstaller\SuperMarketInstaller\bin\Debug\cab1.cab
+C:\Users\Preeti\source\repos\SuperMarketInstaller\SuperMarketInstaller\bin\Debug\SuperMarketInstaller.msi
+C:\Users\Preeti\source\repos\SuperMarketInstaller\SuperMarketInstaller\bin\Debug\SuperMarketInstaller.wixpdb

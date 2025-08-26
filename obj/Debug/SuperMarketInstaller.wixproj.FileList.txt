@@ -1,0 +1,7 @@
+obj\Debug\Product.wixobj
+C:\Users\Preeti\source\repos\SuperMarketInstaller\SuperMarketInstaller\bin\Debug\cab1.cab
+C:\Users\Preeti\source\repos\SuperMarketInstaller\SuperMarketInstaller\bin\Debug\SuperMarketInstaller.msi
+C:\Users\Preeti\source\repos\SuperMarketInstaller\SuperMarketInstaller\bin\Debug\SuperMarketInstaller.wixpdb
+obj\Debug\SuperMarketInstaller.wixproj.BindContentsFileListnull.txt
+obj\Debug\SuperMarketInstaller.wixproj.BindOutputsFileListnull.txt
+obj\Debug\SuperMarketInstaller.wixproj.BindBuiltOutputsFileListnull.txt

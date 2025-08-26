@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+	<Product Id="*" Name="SuperMarket Billing System" Language="1033" Version="1.0.0.0" Manufacturer="Preeti" UpgradeCode="2F9C6F6D-7E41-4D61-9D36-56C1E25F43B7">
+		<Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine" />
+
+		<MajorUpgrade DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
+		<MediaTemplate />
+
+		<Feature Id="ProductFeature" Title="SuperMarket Billing System" Level="1">
+			<ComponentGroupRef Id="ProductComponents" />
+		</Feature>
+	</Product>
+
+	<Fragment>
+		<Directory Id="TARGETDIR" Name="SourceDir">
+			<Directory Id="ProgramFilesFolder">
+				<Directory Id="INSTALLFOLDER" Name="SuperMarketBillingSystem">
+					<!-- Main EXE -->
+					<Component Id="MainExecutable" Guid="A0E4F9C2-67BB-4C59-8D9E-921E6F2A9D40">
+						<File Id="SuperMarketExe" Source="C:\Users\Preeti\source\repos\Super_Market_Billing_System\Debug\Super_Market_Billing_System.exe" KeyPath="yes" />
+					</Component>
+				</Directory>
+			</Directory>
+
+			<!-- Desktop Shortcut -->
+			<Directory Id="DesktopFolder" Name="Desktop">
+				<Component Id="DesktopShortcut" Guid="D7B6A3E9-1A74-4F19-935F-4B20F98F9935">
+					<Shortcut Id="SuperMarketShortcut"
+							  Name="SuperMarket Billing"
+							  Description="Launch SuperMarket Billing System"
+							  Target="[INSTALLFOLDER]SuperMarket.exe"
+							  WorkingDirectory="INSTALLFOLDER" />
+					<RemoveFolder Id="RemoveDesktopShortcut" On="uninstall" />
+					<RegistryValue Root="HKCU" Key="Software\SuperMarketBillingSystem" Name="installed" Type="integer" Value="1" KeyPath="yes"/>
+				</Component>
+			</Directory>
+		</Directory>
+	</Fragment>
+
+	<Fragment>
+		<ComponentGroup Id="ProductComponents" Directory="INSTALLFOLDER">
+			<ComponentRef Id="MainExecutable" />
+			<ComponentRef Id="DesktopShortcut" />
+		</ComponentGroup>
+	</Fragment>
+</Wix>
